@@ -1,6 +1,6 @@
 // Service worker: lets the app open with no internet.
 // Same-site files are served from the saved copy first and refreshed in the background.
-const CACHE = 'sales-app-0191c2a9';
+const CACHE = 'sales-app-984a2fee';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
